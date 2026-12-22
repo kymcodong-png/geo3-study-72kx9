@@ -1,0 +1,45 @@
+<!doctype html><html lang=zh-Hant><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>地理練習室 • 第四冊第一回</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1050px;padding:4%;background:#f4f6f1;color:#183e39;font:17px/1.65 system-ui}header{background:repeating-radial-gradient(ellipse at 95% 130%,#ffffff16 0 1px,transparent 2px 16px),#124e47;color:white;padding:24px 5%;border-radius:22px;margin-bottom:24px}h1{font-size:clamp(23px,4vw,34px);margin:5px 0}small{color:#ffda88;letter-spacing:2px}main{display:grid;grid-template-columns:1fr 260px;gap:20px}section,aside{background:white;border-radius:18px;padding:25px;border:1px solid #dde5df;margin-bottom:16px}button{cursor:pointer;color:inherit;background:white;border:1px solid #ccdcd5;padding:10px;border-radius:10px;font:inherit;margin:3px}button:hover{border-color:#158371;background:#effaf5}button.on,button.go{background:#12665a;color:white}button.choice{width:100%;text-align:left;padding:12px 18px;margin:6px 0}nav{display:grid;grid-template-columns:repeat(5,1fr);margin:15px 0}nav button{padding:5px 0;font-size:15px}button.now{outline:3px solid #efb34c}h2{font-size:21px}b{color:#10715e}.bad{color:#b54d27}summary{cursor:pointer}progress{width:100%;accent-color:#147665}footer{font-size:14px;color:#536a65}article{background:#eff6ef;padding:14px;border-radius:12px}textarea{width:100%}@media(max-width:740px){main{display:block}section,aside{padding:16px}}
+</style>
+<header><small>地理練習室　 /　VOL. 04　第一回・核心觀念</small><h1>東南亞、南亞、西亞與北非</h1>模考各家出版社綜合版（自編題）　·　20 題單選　·　建議 20 分鐘</header><div style="margin-bottom:16px"><a style="display:inline-block;padding:8px;color:#fff;background:#12665a;border-radius:8px" href="geo4-1.html">第一回</a><a style="display:inline-block;padding:8px;color:#12665a;border-radius:8px" href="geo4-2.html">第二回</a><a style="display:inline-block;padding:8px;color:#12665a;border-radius:8px" href="geo4-3.html">第三回</a></div><div id="app"></div><footer id="foot"></footer>
+<script>
+const maps={};function mapAt(q){return maps[q[0]]||""}
+const Q=`東南亞分區|從泰國搭車經寮國前往越南，全程不需渡海。三國同屬哪個地理區？|馬來群島|中南半島|印度半島|阿拉伯半島|1|泰、寮、越位於亞洲大陸東南端。分辨半島和群島，先看陸地是否相連。
+河川與聚落|越南南部某地河道分岔，地勢低平，農民利用肥沃的新生地種稻。最可能位於哪裡？|湄南河河口|印度河平原|紅河三角洲|湄公河三角洲|3|紅河在越南北部，湄南河在泰國。越南南部的線索指向湄公河下游。
+熱帶雨林|新加坡各月均溫約 27°C，每月雨量都超過 100 毫米。哪一種自然植被最能適應？|乾季落葉的疏林|溫帶針葉林|全年常綠的熱帶雨林|耐旱多刺灌木|2|赤道附近終年高溫多雨，沒有明顯乾季。只看高溫還無法區分雨林與莽原。
+季風農業|泰國中部沒有灌溉設備的稻田，農民通常等哪種現象出現才大規模插秧？|夏季西南季風帶來穩定降雨|冬季大陸東北風吹起|河川進入全年最低水位|旱季末蒸發量達最高|0|西南季風從海洋帶來水氣。雨養稻田仰賴雨季開始，不能只看氣溫。
+多元宗教|旅行團從泰國曼谷到印尼雅加達，最可能依序看到哪兩種當地多數居民的宗教活動？|佛教托缽、伊斯蘭教禮拜|印度教祭典、佛教托缽|伊斯蘭教禮拜、天主教彌撒|天主教彌撒、印度教祭典|0|泰國以佛教為主，印尼以伊斯蘭教為主。峇里島的印度教特色不能代表整個印尼。
+熱帶栽培業|某農場大面積栽種單一油棕，僱工採果，附近工廠榨油後大量外銷。屬於何種生產方式？|自給性游耕|綠洲農業|溫帶混合農業|熱帶栽培業|3|大規模、單一經濟作物、面向市場是重要線索。不能只因地處熱帶就選游耕。
+新加坡港|新加坡缺乏廣大腹地，卻能把多國貨物集中後換船運往各地。主要優勢是什麼？|鄰近大型煤鐵礦區|擁有大河深入內陸|位處國際航道並具完善港埠|本地稻米產量極高|2|轉口貿易重視航線交會、裝卸效率和物流服務，與本地原料多寡不同。
+南亞地形|從尼泊爾北部向南穿越印度到半島內部，主要地形依序為何？|德干高原、恆河平原、喜馬拉雅山|喜馬拉雅山、恆河平原、德干高原|恆河平原、德干高原、喜馬拉雅山|喜馬拉雅山、德干高原、恆河平原|1|南亞由北到南可記成高山、平原、高原。半島南部並非全是低平地。
+南亞季風|印度農民期盼六月左右從阿拉伯海吹來的風，這股風由哪個方向吹向印度西岸？|東北往西南|東南往西北|西南往東北|西北往東南|2|風名取決於來向。夏季西南季風由海洋吹向陸地，帶來主要雨季。
+孟加拉洪災|孟加拉沿海平原在豪雨後又遇熱帶氣旋推高海水，排水特別困難。主因為何？|高原陡坡使海水迅速上山|沙漠土壤使河道消失|地處河流源頭，冰川阻塞海港|河口三角洲低平，海水頂托河水|3|上游來水與暴潮同時發生，低窪河口的河水更難排入海洋。風災和水災可能同時出現。
+宗教與生活|在印度瓦拉納西看到許多民眾到恆河沐浴淨身，主要與哪種信仰有關？|伊斯蘭教|基督宗教|神道教|印度教|3|恆河被許多印度教徒視為聖河。佛教雖也起源於南亞，不能只憑地點判斷。
+印度資訊業|班加羅爾的軟體公司承接英語系國家的程式設計業務，最重要的區位條件是什麼？|具英語能力的工程人才與通訊網路|港口水深與大型貨櫃碼頭|鐵礦與煤礦集中|農地廣大且灌溉便利|0|軟體可經網路交付，重視技術人才和溝通能力。港口優勢多見於大量實體貨物。
+南亞農作|同樣炎熱的兩地，甲位於多雨的恆河下游，乙位於較乾燥的印度西北部且有灌溉。最典型的糧食作物搭配是？|甲小麥、乙水稻|甲茶、乙棉花|甲水稻、乙小麥|甲油棕、乙黃麻|2|水稻生長需要較多水分，小麥較耐旱。題目問糧食作物，先排除纖維與飲料作物。
+乾燥環境|沙烏地阿拉伯內陸與撒哈拉沙漠多處位於北回歸線附近，長期少雨的重要共同原因為何？|副熱帶高壓使空氣下沉|赤道低壓使空氣強烈上升|寒帶東風全年控制|夏季西南季風帶入大量水氣|0|下沉空氣增溫，水氣不易凝結。緯度低不代表降雨一定多。
+尼羅河谷|從夜間衛星影像看，埃及燈光呈南北狹長帶，北端向海岸展開成扇形。最能解釋此分布的是？|油田恰好沿全段河流排列|河谷與三角洲供水及耕作條件較佳|地中海降雨深入整片沙漠|人口避開河流集中在沙丘|1|狹長帶是尼羅河谷，北端是三角洲。乾燥區聚落常受穩定水源限制。
+兩河流域|古代美索不達米亞的灌溉文明主要依靠哪兩條河川？|尼羅河與印度河|恆河與布拉馬普特拉河|底格里斯河與幼發拉底河|約旦河與尼羅河|2|兩河流域位於西亞，主要涵蓋今日伊拉克一帶。尼羅河文明位於非洲東北部。
+能源分布|油輪從科威特出發，沿岸可見大量油港。它最先航行在哪個海域？|紅海|黑海|地中海|波斯灣|3|科威特在波斯灣西北端。紅海在阿拉伯半島另一側，和波斯灣之間隔著陸地。
+宗教聖地|某城市有西牆、聖墓教堂和圓頂清真寺。為何不同宗教的信徒都到此朝聖？|麥加是三教共同的發源城市|耶路撒冷對猶太教、基督宗教和伊斯蘭教都具重要意義|開羅是三教唯一的聖城|伊斯坦堡是三教共同的朝拜方向|1|三處地標都在耶路撒冷。伊斯蘭教徒禮拜朝向麥加，兩座城市要分清楚。
+民族與宗教|伊朗許多居民說波斯語，信奉伊斯蘭教。下列推論何者正確？|信奉伊斯蘭教的人可能屬於不同民族|伊朗人因信仰而全屬阿拉伯人|使用波斯語就不可能信奉伊斯蘭教|西亞各國的主要語言都是阿拉伯語|0|民族、語言和宗教是不同面向。波斯人和許多阿拉伯人可有相同宗教信仰。
+經濟轉型|某產油國利用石油收入興建機場、發展觀光、金融與物流。主要希望降低哪種風險？|觀光客增加使石油自然耗盡|油價波動使財政收入不穩|服務業發展使港口無法運作|進口糧食使國內油田減產|1|發展多種收入來源能降低對單一資源的依賴，石油收入也可提供轉型資金。`.split('\n').map(s=>s.split('|'))
+let a=Array(20).fill('-'),i=0,h=[],ok=true,report=''
+try{h=JSON.parse(localStorage.geo4r1Hist||'[]');a=JSON.parse(localStorage.geo4r1Draft||JSON.stringify(a))}catch{ok=false}
+function save(){try{localStorage.geo4r1Hist=JSON.stringify(h);localStorage.geo4r1Draft=JSON.stringify(a)}catch{ok=false}}
+function footnote(){foot.innerHTML=(ok?'紀錄保存在這台電腦的同一瀏覽器。請避免無痕模式。':'此瀏覽器無法儲存，請截圖保留成績。')+'<details><summary>歷次成績（'+h.length+'）</summary>'+h.map(([d,s],j)=>'<button onclick="show(h['+j+'][1])">'+d+' · '+score(s)+' 分</button>').join('')+'</details>'}
+function draw(n){i=n;let q=Q[i],c=a.filter(v=>v!='-').length
+app.innerHTML='<main><section><b>第 '+(i+1)+' 題　/　20</b><h2>'+q[1]+'</h2>'+mapAt(q)+q.slice(2,6).map((v,k)=>'<button class="choice '+(a[i]==k?'on':'')+'" onclick="pick('+k+')">'+'ABCD'[k]+'　'+v+'</button>').join('')+'<p><button onclick="draw('+Math.max(0,i-1)+')">← 上一題</button><button class=go onclick="'+(i<19?'draw(i+1)':'submitQuiz()')+'">'+(i<19?'下一題 →':'檢查並交卷')+'</button></p></section><aside>已作答 '+c+' / 20<progress max=20 value='+c+'></progress><nav>'+a.map((v,j)=>'<button class="'+(v!='-'?'on ':'')+(j==i?'now':'')+'" onclick="draw('+j+')">'+(j+1)+'</button>').join('')+'</nav><button class=go onclick="submitQuiz()">交卷看解析</button><div id=msg></div></aside></main>';footnote()}
+function pick(k){a[i]=String(k);save();draw(i)}
+function submitQuiz(){if(a.includes('-')){draw(a.indexOf('-'));msg.innerText='還有 '+a.filter(x=>x=='-').length+' 題，已跳至漏答題。';return}if(!confirm('確定交卷並查看成績？'))return
+let s=a.join('');h.unshift([new Date().toLocaleString('zh-TW'),s]);a.fill('-');save();show(s)}
+function score(s){return Q.filter((q,j)=>q[6]==s[j]).length*5}
+function show(s){report=s;let bad=[],good=[]
+Q.forEach((q,j)=>{let right=q[6]==s[j],ans=k=>'ABCD'[k]+' '+q[2+Number(k)];(right?good:bad).push('<section><b class="'+(right?'':'bad')+'">'+(j+1)+' ・ '+q[0]+'</b><h2>'+q[1]+'</h2>'+mapAt(q)+(right?'':'<p class=bad>你的答案　'+ans(s[j])+'</p>')+'<b>正解　'+ans(q[6])+'</b><article>'+q[7]+'</article></section>')})
+app.innerHTML='<section><b>測驗結果</b><h1>'+score(s)+' 分 · 答對 '+good.length+' / 20</h1>'+(bad.length?'優先複習　'+Q.filter((q,j)=>q[6]!=s[j]).map(q=>q[0]).join('、'):'全部答對！試著把解題理由說一次。')+'<p>'+(bad.length?'<button onclick="retry()">重練錯題</button>':'')+'<button onclick="draw(0)">回到測驗</button></p><div id=msg>可從下方「歷次成績」再看解析。</div></section>'+bad.join('')+'<details><summary>看答對的題目與解析（'+good.length+'）</summary>'+good.join('')+'</details>';footnote();scrollTo(0,0)}
+function retry(){if(a.some(x=>x!='-')&&!confirm('要以錯題練習取代未交卷的進度嗎？'))return;a=[...report].map((v,j)=>v==Q[j][6]?v:'-');save();draw(a.indexOf('-'));msg.innerText='已保留答對的選項，請完成空白題。'}
+async function copyLink(){let url=location.origin+location.pathname+'#r'+report;try{await navigator.clipboard.writeText(url);msg.innerText='已複製！請貼到 LINE 傳給家長。'}catch{msg.innerHTML='<textarea readonly></textarea>';msg.firstChild.value=url;msg.firstChild.select()}}
+function start(){let s=location.hash.slice(2);if(/^#r[0-3]{20}$/.test(location.hash))show(s);else draw(0)}onhashchange=start;start()
+</script></html>
+
