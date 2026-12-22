@@ -1,0 +1,44 @@
+<!doctype html><html lang=zh-Hant><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>地理練習室 • 第三冊</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1050px;padding:4%;background:#f4f6f1;color:#183e39;font:17px/1.65 system-ui}header{background:repeating-radial-gradient(ellipse at 95% 130%,#ffffff16 0 1px,transparent 2px 16px),#124e47;color:white;padding:24px 5%;border-radius:22px;margin-bottom:24px}h1{font-size:clamp(23px,4vw,34px);margin:5px 0}small{color:#ffda88;letter-spacing:2px}main{display:grid;grid-template-columns:1fr 260px;gap:20px}section,aside{background:white;border-radius:18px;padding:25px;border:1px solid #dde5df;margin-bottom:16px}button{cursor:pointer;color:inherit;background:white;border:1px solid #ccdcd5;padding:10px;border-radius:10px;font:inherit;margin:3px}button:hover{border-color:#158371;background:#effaf5}button.on,button.go{background:#12665a;color:white}button.choice{width:100%;text-align:left;padding:12px 18px;margin:6px 0}nav{display:grid;grid-template-columns:repeat(5,1fr);margin:15px 0}nav button{padding:5px 0;font-size:15px}button.now{outline:3px solid #efb34c}h2{font-size:21px}b{color:#10715e}.bad{color:#b54d27}summary{cursor:pointer}progress{width:100%;accent-color:#147665}footer{font-size:14px;color:#536a65}article{background:#eff6ef;padding:14px;border-radius:12px}textarea{width:100%}@media(max-width:740px){main{display:block}section,aside{padding:16px}}
+</style>
+<header><small>地理練習室　 /　VOL. 03</small><h1>中國區域地理與東北亞</h1>翰林版範圍　·　20 題單選　·　建議 20 分鐘</header><div id="app"></div><footer id="foot"></footer>
+<script>
+const Q=`地勢階梯|自青藏高原沿長江一路往東到上海，途中哪一段最適合利用地勢落差發展水力發電？|長江三角洲|不同地勢階梯交界|河口沖積平原|東部沿海灘地|1|中國地勢西高東低。階梯交界河床降幅大，水量充足時水力潛能高。河口雖水量大，落差卻小。
+季風與雨量|沿北緯約 40 度從東部沿海向西旅行，草原逐漸轉為荒漠。緯度相近，為何植被差這麼多？|越往西日照時間越短|西部離赤道較遠|冬季風向西帶來大量雨水|夏季風水氣難深入內陸|3|同緯度先排除緯度差。距海越遠，加上山脈阻隔，海洋水氣越難到達。
+秦嶺與淮河|甲地一月均溫 −4°C、年雨量 550 毫米。乙地一月均溫 6°C、年雨量 1,200 毫米。傳統農業最可能如何分布？|甲種小麥，乙種水稻|甲種水稻，乙種小麥|兩地都以游牧為主|兩地都以水田為主|0|秦嶺、淮河一線大致接近一月 0°C 等溫線及年雨量 800 毫米線。北方較乾冷，以旱作為主，南方較暖濕，多水田。
+綠洲農業|新疆某村落位於山麓，夏季降雨稀少，河川流量卻隨氣溫升高而增加。當地灌溉主要仰賴什麼？|東南季風降雨|冬季結冰的湖水|高山冰雪融水|夏季颱風降雨|2|抓住「升溫後水量增加」。冰雪融化後流到山麓，提供綠洲水源。乾燥區農業的限制常在水源。
+高地生活|甲地和長江中下游緯度相近，居民卻穿厚袍、養犛牛、種青稞。造成差異的主因是什麼？|距海近|海拔高|位於赤道附近|人口稀少|1|青藏高原海拔高，氣溫低。犛牛和青稞適應高寒環境，人口稀少也是環境影響的結果之一。
+人口分布|以黑河到騰衝的連線分區，哪一側人口較密集？原因為何？|西北側，土地面積大|西北側，礦產集中|東南側，全部都是平原|東南側，水熱條件較好且城市多|3|線的東南側有較多適合農耕的地區和就業機會，也有山地丘陵。土地廣不代表人口密度高。
+人口結構|某地 0～14 歲占比從 23% 降到 14%，65 歲以上從 8% 升到 18%。僅憑這些資料能確定哪一項？|總人口減少|老年人口數恰好加倍|人口結構高齡化|青壯年人數增加|2|占比可以判斷結構。要推算人數，還需要兩期的總人口。看到百分比，先確認分母。
+人口遷移|某縣自然增加 2 萬人，年底總人口卻比年初少 3 萬人。若行政區不變，該年遷移情況如何？|淨移出 5 萬人|淨移出 1 萬人|淨移入 5 萬人|淨移入 1 萬人|0|人口增減＝自然增加＋淨遷移。−3＝2＋淨遷移，所以淨遷移是 −5 萬。負號表示移出多於移入。
+文化擴散|東南亞某港市有福建移民建立的會館和媽祖廟，祭典沿用家鄉方言。這最能說明哪種現象？|不同地區因氣候相同而產生同一信仰|人口遷移帶動文化傳播|宗教傳播只靠網路|當地文化已完全消失|1|會館、方言和祭典都指向移民原鄉。人搬到新地方，也把生活習俗帶過去，稱為遷移擴散。
+工業區位|改革開放初期，某港商到深圳設成衣廠，原料進口，成品外銷。最能解釋當時選址的是哪一組條件？|煤鐵豐富、靠近礦區|高寒少雨、土地廣大|鄰近香港、勞力成本較低|靠近棉田、遠離港口|2|先看年代和產品。早期出口加工重視人力成本、外資與運輸便利，深圳鄰近香港，便於接單和出口。
+產業轉型|一家企業把沿海的組裝線移到內陸，研發與設計團隊仍留在沿海大城。最合理的解釋是什麼？|組裝看成本，研發看人才與資訊|研發最需要低價土地|組裝一定要接近大學|內陸海運比沿海方便|0|同一家公司不同部門的區位需求不同。組裝較受工資與地租影響，研發需要人才和技術交流。
+全球分工|某手機在甲國設計、乙國製造晶片、丙國組裝，從丙國出口。能從這些資料推論什麼？|丙國取得所有利潤|甲國沒有參與生產|乙國一定是最大消費市場|出口地只代表部分生產環節|3|一支手機的價值由多地共同創造。最後出口地的出口金額，不能直接當成該地賺到的利潤。
+市場與內需|某外商原本在中國設廠供應海外，後來針對中國消費者設計商品，並在內陸城市增設門市。策略改變的重點為何？|取得更多礦產|降低遠洋運費以擴大外銷|開拓當地消費市場|尋找更便宜的組裝工人|2|「在地設計、增加門市」是銷售端的線索。設廠可能為了生產成本，開店則要看消費需求。
+貿易與投資|下列哪個案例屬於中國企業對外直接投資？|向澳洲購買鐵礦砂|在印尼出資設立並經營工廠|把電動車賣到歐洲|向日本訂購生產機器|1|跨國買賣商品是貿易。出資在海外設廠並參與經營，才符合直接投資的特徵。
+一帶一路|運輸公司規劃甲、乙兩線。甲由西安經中亞以鐵路運往歐洲，乙由泉州經麻六甲海峽進入印度洋。兩線如何對應？|甲為絲綢之路經濟帶，乙為海上絲綢之路|甲為海上絲綢之路，乙為經濟帶|兩者都是陸上經濟帶|兩者都是海上絲綢之路|0|「帶」指陸上經濟帶，「路」指海上絲綢之路。先用中亞、海峽辨別海陸，再配名稱。
+日本冬季降雪|冬季從日本海沿岸的新潟越過山區到東京，常見新潟大雪，東京卻晴朗。原因為何？|東京冬季受颱風控制|新潟位於夏季風背風面|東京比新潟更靠近北極|西北季風越過日本海後遇山抬升|3|冬季西北風從大陸吹出，經過日本海補充水氣，在迎風坡降雪，越山後到太平洋側較乾燥。
+日本地形|日本某河從山區流到海邊只有 80 公里，源頭海拔約 2,000 公尺。哪種利用較符合這段河流的條件？|發展大型內河貨運|利用河川落差發電|全年行駛遠洋輪船|在上游建大型海港|1|山多、平原狹小使許多河流短而陡。坡度大有利水力發電，航運則需要水深穩定、河道較平緩。
+東北亞文化|首爾古宮與日本寺廟可見漢字題字，街上又分別使用韓文與日文假名。這反映什麼？|三地口語完全相同|兩地都未曾受外來文化影響|共享部分文化元素，也發展出在地特色|使用漢字就表示氣候相同|2|漢字是文化交流的線索，文字的使用方式會在各地發展變化。共享文字不代表語言相同。
+日本工業帶|日本大型鋼鐵廠多沿太平洋及瀨戶內海沿岸設立，港口可停靠大型散裝船。主要優勢為何？|方便大量進口煤鐵及運出產品|靠近日本主要鐵礦產區|冬季積雪提供煉鋼冷卻水|遠離城市以取得更多勞工|0|日本鋼鐵業仰賴進口大宗原料。臨海設廠可減少陸運和轉運成本，看到港口要想到運輸。
+南韓經濟挑戰|某年全球電子產品需求下降，南韓多家出口導向的晶片廠同步減產。這最能說明哪項風險？|國內完全沒有消費市場|晶片業只能靠廉價勞工|出口越多就越不受國際景氣影響|產業依賴外需，容易受全球景氣波動影響|3|海外訂單減少會直接影響出口型工廠。題目提供的是需求變動，不能據此推論技術或工資改變。`.split('\n').map(s=>s.split('|'))
+let a=Array(20).fill('-'),i=0,h=[],ok=true,report=''
+try{h=JSON.parse(localStorage.geoHist||'[]');a=JSON.parse(localStorage.geoDraft||JSON.stringify(a))}catch{ok=false}
+function save(){try{localStorage.geoHist=JSON.stringify(h);localStorage.geoDraft=JSON.stringify(a)}catch{ok=false}}
+function footnote(){foot.innerHTML=(ok?'紀錄保存在這台電腦的同一瀏覽器。請避免無痕模式。':'此瀏覽器無法儲存，請截圖保留成績。')+'<details><summary>歷次成績（'+h.length+'）</summary>'+h.map(([d,s],j)=>'<button onclick="show(h['+j+'][1])">'+d+' · '+score(s)+' 分</button>').join('')+'</details>'}
+function draw(n){i=n;let q=Q[i],c=a.filter(v=>v!='-').length
+app.innerHTML='<main><section><b>第 '+(i+1)+' 題　/　20</b><h2>'+q[1]+'</h2>'+q.slice(2,6).map((v,k)=>'<button class="choice '+(a[i]==k?'on':'')+'" onclick="pick('+k+')">'+'ABCD'[k]+'　'+v+'</button>').join('')+'<p><button onclick="draw('+Math.max(0,i-1)+')">← 上一題</button><button class=go onclick="'+(i<19?'draw(i+1)':'submitQuiz()')+'">'+(i<19?'下一題 →':'檢查並交卷')+'</button></p></section><aside>已作答 '+c+' / 20<progress max=20 value='+c+'></progress><nav>'+a.map((v,j)=>'<button class="'+(v!='-'?'on ':'')+(j==i?'now':'')+'" onclick="draw('+j+')">'+(j+1)+'</button>').join('')+'</nav><button class=go onclick="submitQuiz()">交卷看解析</button><div id=msg></div></aside></main>';footnote()}
+function pick(k){a[i]=String(k);save();draw(i)}
+function submitQuiz(){if(a.includes('-')){draw(a.indexOf('-'));msg.innerText='還有 '+a.filter(x=>x=='-').length+' 題，已跳至漏答題。';return}if(!confirm('確定交卷並查看成績？'))return
+let s=a.join('');h.unshift([new Date().toLocaleString('zh-TW'),s]);a.fill('-');save();show(s)}
+function score(s){return Q.filter((q,j)=>q[6]==s[j]).length*5}
+function show(s){report=s;let bad=[],good=[]
+Q.forEach((q,j)=>{let right=q[6]==s[j],ans=k=>'ABCD'[k]+' '+q[2+Number(k)];(right?good:bad).push('<section><b class="'+(right?'':'bad')+'">'+(j+1)+' ・ '+q[0]+'</b><h2>'+q[1]+'</h2>'+(right?'':'<p class=bad>你的答案　'+ans(s[j])+'</p>')+'<b>正解　'+ans(q[6])+'</b><article>'+q[7]+'</article></section>')})
+app.innerHTML='<section><b>測驗結果</b><h1>'+score(s)+' 分 · 答對 '+good.length+' / 20</h1>'+(bad.length?'優先複習　'+Q.filter((q,j)=>q[6]!=s[j]).map(q=>q[0]).join('、'):'全部答對！試著把解題理由說一次。')+'<p>'+(bad.length?'<button onclick="retry()">重練錯題</button>':'')+'<button onclick="draw(0)">回到測驗</button></p><div id=msg>可從下方「歷次成績」再看解析。</div></section>'+bad.join('')+'<details><summary>看答對的題目與解析（'+good.length+'）</summary>'+good.join('')+'</details>';footnote();scrollTo(0,0)}
+function retry(){if(a.some(x=>x!='-')&&!confirm('要以錯題練習取代未交卷的進度嗎？'))return;a=[...report].map((v,j)=>v==Q[j][6]?v:'-');save();draw(a.indexOf('-'));msg.innerText='已保留答對的選項，請完成空白題。'}
+async function copyLink(){let url=location.origin+location.pathname+'#r'+report;try{await navigator.clipboard.writeText(url);msg.innerText='已複製！請貼到 LINE 傳給家長。'}catch{msg.innerHTML='<textarea readonly></textarea>';msg.firstChild.value=url;msg.firstChild.select()}}
+function start(){let s=location.hash.slice(2);if(/^#r[0-3]{20}$/.test(location.hash))show(s);else draw(0)}onhashchange=start;start()
+</script></html>
+
